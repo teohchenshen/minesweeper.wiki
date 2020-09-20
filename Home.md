@@ -30,6 +30,15 @@ Minesweeper is a single player game. You first hit the happy face and you see wh
 **Game Screen Flow**
 ![](flow.JPG)
 
+**User Interface**
+When opening the program, the main menu will be prompted to the user. The player will then be able to choose the difficulty of the game. When succeeding in completing the game, the score will be displayed. When the player loses, it is game over for the player. After the score, the player can choose another difficulty for a new game or the player can choose to close the program if want to.
+
+**Gameplay**
+
+**Assets**
+1. Sound effects
+2. Images
+
 
 
 

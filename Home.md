@@ -15,6 +15,8 @@ Minesweeper is a single player game. You first hit the happy face and you see wh
 
 Main Menu
 
+![](images/main_menu.PNG)
+
 ![](images/score.PNG)
 
 

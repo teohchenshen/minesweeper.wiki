@@ -1,5 +1,3 @@
-Welcome to the minesweeper wiki!
-
 **Team and Title Details**
 
 **Team Members**:
@@ -12,7 +10,20 @@ Welcome to the minesweeper wiki!
 
 **Overview of gameplay**
 
-Minesweeper is a single player game 
+Minesweeper is a single player game. You first hit the happy face and you see what the numbers on the mine grind means and where the bombs are. Then he shows how to post a red flag to show the computer where the mine is and know not to click the bomb. Some beginners might find some bombs in the very beginning; but with practice you will get better.
+
+
+**Main Menu**
+![](images/main_menu.PNG)
+
+**Game Board**
+![](images/gameboard.PNG)
+
+**Score board**
+![](images/score.PNG)
+
+
+
 
 
 

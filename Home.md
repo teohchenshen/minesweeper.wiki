@@ -1,5 +1,3 @@
-Welcome to the minesweeper wiki!
-
 **Team and Title Details**
 
 **Team Members**:

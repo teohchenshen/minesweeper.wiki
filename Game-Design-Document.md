@@ -7,7 +7,7 @@
 3. Ian Marcellus Ong Hong 101215957
 
 **Team Profile**:
-The team name is LIT. The team consists of Teoh Chen Shen who is the leader, Lai Kok Wui, and Ian Marcellus Ong Hong. The team members can be contacted through email studentid@swinburne.edu.my. For this project, the leader has been tasked with the overview of the gameplay and the actual gameplay. Lai has been tasked with the images of the game and pushing them into GitHub. Ian has been tasked with creating the game screen flow, describing the user interface and the assets.
+The team name is LIT. The team consists of Teoh Chen Shen who is the leader, Lai Kok Wui, and Ian Marcellus Ong Hong. The team members can be contacted through email studentid@swinburne.edu.my. For this project, the leader has been tasked with the overview of the gameplay and the actual gameplay. Kok Wui has been tasked with the images of the game and pushing them into GitHub. Ian has been tasked with creating the game screen flow, describing the user interface and the assets.
 
 **Game Title**: Minesweeper
 

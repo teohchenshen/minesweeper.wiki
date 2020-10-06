@@ -1,4 +1,4 @@
-**Team and Title Details**
+![](ian_wtf.jpg)**Team and Title Details**
 
 **Team Members**:
 

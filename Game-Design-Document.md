@@ -7,6 +7,9 @@
 3. Ian Marcellus Ong Hong 101215957
 
 **Team Profile**:
+My name is Teoh Chen Shen. My hobby is playing badminton and watching movies. I am currently studying in Swinburne University Sarawak.
+![](Teoh.jpeg)
+
 My name is Ian Marcellus Ong Hong. I just like watching anime and playing video games. My future career path is to be a cybersecurity specialist.
 ![](ian_wtf.jpg)
 
